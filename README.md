@@ -119,7 +119,7 @@ Potential improvements include:
 
 **Krish Prasad**  
 Electronics & Communication Engineering  
-Digital Design | RTL | FPGA Enthusiast  
+Digital Design | RTL | VLSI Enthusiast  
 
 ---
 
